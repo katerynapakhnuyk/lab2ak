@@ -3,7 +3,6 @@
 .cpu cortex-m4
 .thumb
 
-@ Додайте цей рядок, щоб лінкер знав, що це Thumb-функція
 .type lab1, %function 
 
 #define A #14
